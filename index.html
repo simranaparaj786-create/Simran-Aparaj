@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Simran Aparaj - Resume</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #d6e6fb 0%, #9fc7f3 100%);
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .container {
+    background: #fff;
+    width: 90%;
+    max-width: 700px;
+    padding: 35px 40px 40px 40px;
+    box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+    border-radius: 10px;
+  }
+
+  /* Profile Section */
+  #profile {
+    text-align: center;
+  }
+
+  #profile h1 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+  }
+
+  #profile img {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    border: 2.5px solid #007bff;
+    object-fit: cover;
+    margin-bottom: 25px;
+  }
+
+  #profile h2 {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+  }
+
+  .about-info p {
+    font-size: 1rem;
+    margin: 8px 0;
+  }
+
+  .about-info b {
+    font-weight: 600;
+  }
+
+  /* Buttons */
+  .btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    margin-top: 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+  }
+
+  .btn:focus-visible {
+    outline: 3px solid #003f80;
+    outline-offset: 2px;
+  }
+
+  /* Resume Section */
+  #resume {
+    display: none;
+  }
+
+  #resume h1 {
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+    color: #007bff;
+  }
+
+  #contact-info {
+    font-size: 0.9rem;
+    color: #444;
+    margin-bottom: 18px;
+    line-height: 1.4;
+  }
+
+  #contact-info span,
+  #contact-info a {
+    color: #007bff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    margin-right: 16px;
+    margin-bottom: 6px;
+  }
+
+  #contact-info a:hover,
+  #contact-info a:focus-visible {
+    text-decoration: underline;
+    outline: none;
+  }
+
+  #contact-info svg {
+    fill: #007bff;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+  }
+
+  hr {
+    border: none;
+    border-top: 1.2px solid #007bff;
+    margin: 18px 0 25px 0;
+    opacity: 0.3;
+  }
+
+  h3.section-title {
+    font-weight: 600;
+    color: #007bff;
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 4px;
+  }
+
+  ul {
+    padding-left: 18px;
+    margin-bottom: 14px;
+  }
+
+  p,
+  ul li {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #222;
+  }
+
+  #resume-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  #resume-buttons .btn {
+    width: 200px;
+    padding: 12px 0;
+  }
+
+  @media (max-width: 480px) {
+    .container {
+      padding: 25px 20px 30px 20px;
+    }
+
+    #resume-buttons {
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    #resume-buttons .btn {
+      width: 100%;
+    }
+
+    #contact-info span,
+    #contact-info a {
+      margin-bottom: 8px;
+      margin-right: 0;
+      display: inline-flex;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container" role="main">
+
+  <!-- Profile / About Me -->
+  <section id="profile" aria-label="Profile and About Me">
+    <h1>My Profile</h1>
+
+    <!-- img.png must be in the same folder as this HTML file -->
+    <img src="img.png" alt="Profile picture of Simran Aparaj" />
+
+    <h2>About Me</h2>
+    <div class="about-info">
+      <p><b>Name:</b> Simran Aparaj</p>
+      <p><b>USN:</b> 2MM23CS070</p>
+      <p><b>Semester:</b> 5th Sem</p>
+      <p><b>Course:</b> B.E. Computer Science Engineering</p>
+      <p><b>College:</b> Maratha Mandal's Engineering College</p>
+      <p><b>City:</b> Belgavi – 590001</p>
+    </div>
+
+    <button class="btn" id="viewResumeBtn" aria-controls="resume" aria-expanded="false">
+      View Resume
+    </button>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" aria-label="Full Resume">
+    <h1>Simran Aparaj</h1>
+
+    <div id="contact-info" aria-label="Contact Information">
+      <span aria-label="Location">Belgavi, Karnataka – 590001</span>
+      <br />
+      <span aria-label="Phone">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.21 11.36 11.36 0 003.55.57 1 1 0 011 1v3.5a1 1 0 01-1 1A17 17 0 013 5a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.55 1 1 0 01-.21 1.11z" />
+        </svg>
+        7975956964
+      </span>
+      <br />
+      <span aria-label="Email">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22.54 6.42a2.07 2.07 0 01-2.22 2.21 2.07 2.07 0 01-2.21-2.22 2.07 2.07 0 012.22-2.21 2.07 2.07 0 012.21 2.22zM7.5 8.63c-.54 0-1.04.32-1.27.81h-.03A1 1 0 005.5 10v7a1 1 0 002 0v-6.31c0-.18.1-.4.24-.52a1.13 1.13 0 01.77-.29h.01a1 1 0 00-.02-2zM23 18v-2.08a6.53 6.53 0 00-1.94-4.6 7 7 0 00-4.65-1.9h-1a1 1 0 00-.94.7 7 7 0 00-.5 3.24v.18a5.58 5.58 0 001.71 3.98 6.83 6.83 0 004.37 1.84h.55a1 1 0 001-1z" />
+        </svg>
+        <a href="mailto:simranaparaj786@gmail.com" target="_blank" rel="noopener">
+          simranaparaj786@gmail.com
+        </a>
+      </span>
+    </div>
+
+    <hr />
+
+    <h3 class="section-title">Career Objective</h3>
+    <p>
+      Enthusiastic and detail-oriented Computer Science Engineering undergraduate with a strong interest in
+      cloud computing, data-driven solutions, and modern web technologies. Eager to apply skills in Python,
+      Java, Azure, SQL, and web development to real-world projects. Looking for opportunities and internships
+      that will help me grow as a cloud and software professional while contributing to impactful technical solutions.
+    </p>
+
+    <h3 class="section-title">Education</h3>
+    <p><b>Bachelor of Engineering (B.E.),</b> Computer Science Engineering</p>
+    <p>Maratha Mandal's Engineering College, Belgavi</p>
+    <p>Visvesvaraya Technological University (VTU)</p>
+    <p><i>Undergraduate (UG) – Currently Pursuing</i></p>
+
+    <h3 class="section-title">Technical Skills</h3>
+    <ul>
+      <li><b>Programming Languages:</b> Python, Java, C, HTML</li>
+      <li><b>Cloud & Data:</b> Microsoft Azure, Azure Data & SQL Fundamentals</li>
+      <li><b>Tools & Platforms:</b> Power BI, Excel, GitHub</li>
+      <li><b>AI & Automation:</b> Familiar with modern AI tools and platforms</li>
+      <li><b>Languages:</b> English, Hindi, Kannada, Korean (learning)</li>
+    </ul>
+
+    <h3 class="section-title">Certifications</h3>
+    <ul>
+      <li>Microsoft Azure Fundamentals (Cloud Computing Basics)</li>
+      <li>Azure Data & SQL Fundamentals</li>
+      <li>Python Programming Basics</li>
+      <li>Web Development Essentials (HTML/CSS)</li>
+    </ul>
+
+    <h3 class="section-title">Workshops & Training</h3>
+    <ul>
+      <li>Workshop on Azure Cloud Computing & Resource Deployment</li>
+      <li>Workshop on OCR & Computer Vision Using Azure</li>
+      <li>Workshop on GitHub Pages & Resume Website Deployment</li>
+      <li>Workshop on SQL & Database Management Systems</li>
+      <li>Workshop on Networking & TCP/IP Fundamentals</li>
+    </ul>
+
+    <h3 class="section-title">Projects</h3>
+    <ul>
+      <li>
+        <b>Azure Cloud Computing Mini & Major Projects</b><br />
+        Designed and deployed sample cloud solutions using Microsoft Azure services,
+        focusing on virtual machines, storage, and basic resource management to understand scalable cloud infrastructures.
+      </li>
+      <li>
+        <b>Resume Webpage</b><br />
+        Created a personal resume website using HTML/CSS and GitHub Pages, showcasing academic background,
+        skills, and projects with a responsive and clean user interface.
+      </li>
+      <li>
+        <b>Price Comparison System</b><br />
+        Built a basic system concept for comparing product prices from multiple sources to help users make
+        better purchasing decisions; focused on logical design, data handling, and user-friendly output.
+      </li>
+    </ul>
+
+    <h3 class="section-title">Experience</h3>
+    <p><b>Fresher</b></p>
+    <p>Currently seeking internship and entry-level opportunities to gain hands-on industry experience.</p>
+
+    <h3 class="section-title">Extracurricular & Additional Activities</h3>
+    <ul>
+      <li>Active participant in technical workshops and seminars related to cloud, AI, and networking.</li>
+      <li>Regularly explores online learning platforms to strengthen programming and cloud computing skills.</li>
+      <li>Interested in learning new languages and exploring global tech culture.</li>
+    </ul>
+
+    <h3 class="section-title">Declaration</h3>
+    <p>
+      I hereby declare that the information given above is true and correct to the best of my knowledge and belief.
+    </p>
+
+    <div id="resume-buttons">
+      <button class="btn" id="backBtn" aria-controls="profile" aria-expanded="false">
+        ← Back to Homepage
+      </button>
+      <!-- Update resume.pdf to actual file name if you generate a PDF -->
+      <a href="resume.pdf" download class="btn" id="downloadBtn">
+        Download Resume (PDF)
+      </a>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  const profile = document.getElementById('profile');
+  const resume = document.getElementById('resume');
+  const viewBtn = document.getElementById('viewResumeBtn');
+  const backBtn = document.getElementById('backBtn');
+
+  viewBtn.addEventListener('click', () => {
+    profile.style.display = 'none';
+    resume.style.display = 'block';
+    viewBtn.setAttribute('aria-expanded', 'true');
+    backBtn.setAttribute('aria-expanded', 'false');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  backBtn.addEventListener('click', () => {
+    resume.style.display = 'none';
+    profile.style.display = 'block';
+    viewBtn.setAttribute('aria-expanded', 'false');
+    backBtn.setAttribute('aria-expanded', 'true');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+</body>
+</html>
